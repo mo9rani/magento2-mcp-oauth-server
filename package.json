@@ -1,0 +1,21 @@
+{
+  "name": "mcp-magento2",
+  "version": "1.0.0",
+  "description": "Magento 2 MCP Server - HTTP standalone server for Magento 2 API integration",
+  "main": "mcp-server-http.js",
+  "scripts": {
+    "start": "node mcp-server-http.js"
+  },
+  "keywords": ["magento", "mcp", "magento2", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "axios": "^1.8.1",
+    "body-parser": "^1.20.3",
+    "date-fns": "^3.6.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  }
+}
